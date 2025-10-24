@@ -1,0 +1,43 @@
+name: Stale Issues and PRs
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # 毎日UTC 0時に実行
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/stale@v9
+      with:
+        repo-token: ${{ secrets.GITHUB_TOKEN }}
+
+        # Issue設定
+        stale-issue-message: |
+          このIssueは60日間活動がないため、古いものとしてマークされました。
+          14日以内に新しい活動がない場合、自動的にクローズされます。
+          このIssueがまだ関連性がある場合は、コメントを追加してください。
+        close-issue-message: |
+          このIssueは活動がないため自動的にクローズされました。
+          必要に応じて再度開くことができます。
+        days-before-stale: 60
+        days-before-close: 14
+        stale-issue-label: 'stale'
+        exempt-issue-labels: 'pinned,security,bug'
+
+        # Pull Request設定
+        stale-pr-message: |
+          このPull Requestは30日間活動がないため、古いものとしてマークされました。
+          7日以内に新しい活動がない場合、自動的にクローズされます。
+        close-pr-message: |
+          このPull Requestは活動がないため自動的にクローズされました。
+          必要に応じて再度開くことができます。
+        days-before-pr-stale: 30
+        days-before-pr-close: 7
+        stale-pr-label: 'stale'
+        exempt-pr-labels: 'pinned,security'

@@ -1,0 +1,44 @@
+# ファイルパスに基づいて自動的にラベルを付与する設定
+
+'documentation':
+  - '**/*.md'
+  - 'docs/**/*'
+
+'dependencies':
+  - 'package.json'
+  - 'package-lock.json'
+  - 'yarn.lock'
+  - 'pnpm-lock.yaml'
+
+'github-actions':
+  - '.github/workflows/**/*'
+
+'tests':
+  - '**/*.test.js'
+  - '**/*.test.ts'
+  - '**/*.spec.js'
+  - '**/*.spec.ts'
+  - 'tests/**/*'
+  - '__tests__/**/*'
+
+'frontend':
+  - 'src/components/**/*'
+  - 'src/pages/**/*'
+  - 'public/**/*'
+  - '**/*.css'
+  - '**/*.scss'
+  - '**/*.html'
+
+'backend':
+  - 'src/api/**/*'
+  - 'src/server/**/*'
+  - 'src/controllers/**/*'
+  - 'src/models/**/*'
+
+'config':
+  - '**/*.config.js'
+  - '**/*.config.ts'
+  - '.env.example'
+  - 'tsconfig.json'
+  - '.eslintrc*'
+  - '.prettierrc*'

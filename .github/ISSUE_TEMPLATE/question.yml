@@ -1,0 +1,39 @@
+name: Question
+description: 質問や相談をする
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        質問を提出いただきありがとうございます。以下のフォームに詳細を記入してください。
+
+  - type: textarea
+    id: question
+    attributes:
+      label: 質問内容
+      description: 質問や相談したい内容を記入してください。
+      placeholder: 質問を記入してください...
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: 背景・コンテキスト
+      description: 質問の背景や、何をしようとしているのか説明してください。
+      placeholder: 背景情報を記入してください...
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: 試したこと
+      description: すでに試したことや調べたことがあれば記入してください。
+      placeholder: 試したことを記入してください...
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: 追加情報
+      description: その他、参考になる情報があれば記入してください。
+      placeholder: 追加情報を記入してください...

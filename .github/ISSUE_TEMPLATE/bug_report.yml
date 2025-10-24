@@ -1,0 +1,66 @@
+name: Bug Report
+description: バグや問題を報告する
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        バグレポートを提出いただきありがとうございます。以下のフォームにできるだけ詳しく記入してください。
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 問題の説明
+      description: 何が起こっているのか、できるだけ詳しく説明してください。
+      placeholder: 詳細な説明を記入してください...
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 再現手順
+      description: バグを再現するための手順を教えてください。
+      placeholder: |
+        1. '...'にアクセス
+        2. '...'をクリック
+        3. '...'までスクロール
+        4. エラーが発生
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待される動作
+      description: 何が起こることを期待していましたか？
+      placeholder: 期待される動作を記入してください...
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: スクリーンショット
+      description: 該当する場合は、問題を説明するのに役立つスクリーンショットを追加してください。
+      placeholder: スクリーンショットをここにドラッグ&ドロップ...
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: 環境情報
+      description: 実行環境の情報を提供してください。
+      placeholder: |
+        - OS: [例：Windows 11, macOS 14, Ubuntu 22.04]
+        - ブラウザ: [例：Chrome 120, Firefox 121, Safari 17]
+        - バージョン: [例：v1.0.0]
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: 追加情報
+      description: この問題に関する他の情報があれば記入してください。
+      placeholder: 追加のコンテキストを記入してください...
